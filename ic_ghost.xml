@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Geometric ghost; eyes are holes so the monochrome icon works too -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M32,76 L32,48 L40,34 L50,28 L58,28 L68,34 L76,48 L76,76 L69,70 L61,76 L54,70 L47,76 L39,70 Z M43,45 h8 v9 h-8 Z M57,45 h8 v9 h-8 Z" />
+    <!-- Terminal cursor -->
+    <path android:fillColor="#FFFFFF" android:pathData="M58,79 h16 v4 h-16 Z" />
+</vector>
